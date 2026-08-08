@@ -1,0 +1,12 @@
+import {logoApp} from '../../assets/index';
+import styles from './Header.module.css';
+
+ export const Header = () => {
+   return (
+     <div className="border-b border-stroke-1">
+        <img src={logoApp} width={104} height={32} alt='App_logo'/>
+        <button>Connexion</button>
+     </div>
+   )
+ }
+ 
